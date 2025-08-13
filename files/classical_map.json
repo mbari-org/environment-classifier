@@ -1,0 +1,52 @@
+{
+  "benthic": [
+    "Sea Anemones",
+    "Flatfish",
+    "Gastropods",
+    "Sea stars",
+    "Feather stars and sea lilies",
+    "Sea cucumbers",
+    "Urchins",
+    "Glass sponges",
+    "Sea fans",
+    "Soft corals",
+    "Sea pens",
+    "Stony corals",
+    "Black corals",
+    "Crabs",
+    "Squat lobsters",
+    "Barnacles",
+    "Sea spiders",
+    "Worms",
+    "Brittle Stars",
+    "Tube-Dwelling Anemones",
+    "Demosponges ",
+    "Zoanthids",
+    " Clams"
+  ],
+  "midwater": [
+    "Eel-like",
+    "Cephalopods",
+    "Pteropods",
+    "Amphipod-like",
+    "Isopods",
+    "Medusae",
+    "Calycophorae",
+    "Physonectae",
+    "Lobata-like",
+    "Beroidae",
+    "Appendicularia",
+    "Pyrosome",
+    "Salps",
+    "Worm-like",
+    "Arrow Worms",
+    "Cydippida"
+  ],
+  "both": [
+    "Bony fishes",
+    "Sharks",
+    "Rays and Skates",
+    "Shrimps"
+  ],
+  "neither": []
+}

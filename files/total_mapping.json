@@ -1,0 +1,199 @@
+{
+  "Sea Anemones": {
+    "include": ["Actiniaria"],
+    "exclude": []
+  },
+  "Flatfish": {
+    "include": ["Pleuronectiformes"],
+    "exclude": []
+  },
+  "Eels": {
+    "include": ["Anguilliformes", "Notacanthiformes", "Myxiniformes", "Zoarcidae"],
+    "exclude": []
+  },
+  "Gastropods": {
+    "include": ["Gastropoda"],
+    "exclude": []
+  },
+  "Sharks": {
+    "include": ["Selachii"],
+    "exclude": ["Batoidea", "Holocephali"]
+  },
+  "Chimaeras": {
+    "include": ["Holocephali", "ratfish"],
+    "exclude": []
+  },
+  "Sea stars": {
+    "include": ["Asteroidea"],
+    "exclude": []
+  },
+  "Feather stars and sea lilies": {
+    "include": ["Crinoidea"],
+    "exclude": []
+  },
+  "Sea cucumbers": {
+    "include": ["Holothuroidea"],
+    "exclude": []
+  },
+  "Urchins": {
+    "include": ["Echinoidea"],
+    "exclude": []
+  },
+  "Glass sponges": {
+    "include": ["Hexactinellida"],
+    "exclude": []
+  },
+  "Sea fans": {
+    "include": [
+      "Gorgoniidae", "Isididae", "Chrysogorgiidae", "Corallium", "Paragorgia", "Sibogagorgia", "Keratoisididae",
+      "Primnoidae", "Plexauridae", "Acanthogorgiidae", "Victorgorgiidae", "Hemicorallium abyssale",
+      "Hemicorallium ducale", "Hemicorallium laauense", "Pleurocorallium", "Pleurogorgia"
+    ],
+    "exclude": []
+  },
+  "Soft corals": {
+    "include": ["Alcyoniidae", "Clavulariidae", "Anthomastinae"],
+    "exclude": [
+      "Gorgoniidae", "Isididae", "Chrysogorgiidae", "Corallium", "Paragorgia", "Sibogagorgia", "Keratoisididae",
+      "Primnoidae", "Plexauridae", "Acanthogorgiidae", "Victorgorgiidae", "Hemicorallium abyssale",
+      "Hemicorallium ducale", "Hemicorallium laauense", "Pleurocorallium", "Pleurogorgia",
+      "Hexactinellida", "Scleractinia", "Antipatharia", "Pennatuloidea"
+    ]
+  },
+  "Sea pens": {
+    "include": ["Pennatuloidea"],
+    "exclude": []
+  },
+  "Stony corals": {
+    "include": ["Scleractinia"],
+    "exclude": []
+  },
+  "Black corals": {
+    "include": ["Antipatharia"],
+    "exclude": []
+  },
+  "Crabs": {
+    "include": ["Brachyura", "Lithodidae", "Lithodoidea"],
+    "exclude": []
+  },
+  "Shrimps": {
+    "include": [
+      "Dendrobranchiata", "Stenopodidea", "Procarididea", "Caridea", "Axiidea", "Gebiidea", "Mysida", "Mysidacea"
+    ],
+    "exclude": []
+  },
+  "Squat lobsters": {
+    "include": ["Galatheoidea", "Chirostyloidea"],
+    "exclude": []
+  },
+  "Barnacles": {
+    "include": ["Cirripedia"],
+    "exclude": []
+  },
+  "Sea spiders": {
+    "include": ["Pycnogonida"],
+    "exclude": []
+  },
+  "Worms": {
+    "include": ["Annelida"],
+    "exclude": []
+  },
+  "Brittle Stars": {
+    "include": ["Ophiuroidea"],
+    "exclude": []
+  },
+  "Tube-Dwelling Anemones": {
+    "include": ["Ceriantharia"],
+    "exclude": []
+  },
+  "Demosponges ": {
+    "include": ["Demospongiae"],
+    "exclude": []
+  },
+  "Zoanthids": {
+    "include": ["Zoantharia"],
+    "exclude": []
+  },
+  "Clams": {
+    "include": ["Bivalvia"],
+    "exclude": []
+  },
+  "Bony fishes": {
+    "include": ["Actinopterygii"],
+    "exclude": [
+      "Pleuronectiformes", "Anguilliformes", "Notacanthiformes", "Myxiniformes", "Zoarcidae", "Idiacanthinae"
+    ]
+  },
+  "Eel-like": {
+    "include": ["Anguilliformes", "Zoarcidae", "Saccopharyngiformes", "Idiacanthinae", "Myxiniformes"],
+    "exclude": []
+  },
+  "Rays and Skates": {
+    "include": ["Batoidea"],
+    "exclude": []
+  },
+  "Cephalopods": {
+    "include": ["Cephalopoda"],
+    "exclude": []
+  },
+  "Pteropods": {
+    "include": ["Pteropoda"],
+    "exclude": []
+  },
+  "Amphipod-like": {
+    "include": ["Amphipoda"],
+    "exclude": []
+  },
+  "Isopods": {
+    "include": ["Isopoda"],
+    "exclude": []
+  },
+  "Medusae": {
+    "include": [
+      "Scyphozoa", "Corynidae", "Bythotiaridae", "Pandeidae", "Trachylinae", "Aequoreidae", "Clytia", "Dipleurosoma",
+      "Eutima", "Eutonina", "Tima", "Ptychogena", "Melicertum", "Mitrocomidae", "Phialella", "Aglaophenia",
+      "Chromatonema", "Modeeria", "Tiaropsidae", "Phialidium"
+    ],
+    "exclude": []
+  },
+  "Calycophorae": {
+    "include": ["Calycophorae"],
+    "exclude": []
+  },
+  "Physonectae": {
+    "include": ["Physonectae"],
+    "exclude": []
+  },
+  "Lobata-like": {
+    "include": ["Lobata", "Thalassocalycida"],
+    "exclude": []
+  },
+  "Beroidae": {
+    "include": ["Beroidae"],
+    "exclude": []
+  },
+  "Appendicularia": {
+    "include": ["Appendicularia", "inner filter", "outer filter"],
+    "exclude": []
+  },
+  "Pyrosome": {
+    "include": ["Pyrosomatida"],
+    "exclude": []
+  },
+  "Salps": {
+    "include": ["Salpida", "Cyclosalpa", "salp chain"],
+    "exclude": []
+  },
+  "Worm-like": {
+    "include": ["Annelida", "Nemertea"],
+    "exclude": []
+  },
+  "Arrow Worms": {
+    "include": ["Chaetognatha"],
+    "exclude": []
+  },
+  "Cydippida": {
+    "include": ["Cydippida"],
+    "exclude": []
+  }
+}
